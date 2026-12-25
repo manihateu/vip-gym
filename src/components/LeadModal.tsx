@@ -59,13 +59,12 @@ export default function LeadModal({
             exit={{ opacity: 0, y: 18, scale: 0.96 }}
             transition={{ duration: 0.45, ease: EASE }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-[520px] overflow-hidden rounded-[32px] border border-gold/40 bg-[#101014] p-7 text-paper shadow-[0_40px_100px_-20px_rgba(0,0,0,.8)] sm:p-10"
+            className="relative w-full max-w-[520px] overflow-hidden rounded-[18px] border border-gold/40 bg-[#101014] p-7 text-paper shadow-[0_40px_100px_-20px_rgba(0,0,0,.8)] sm:p-10"
           >
-            <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-[radial-gradient(circle,rgba(201,162,75,.22),transparent_70%)] blur-xl" />
             <button
               type="button"
               onClick={onClose}
-              className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-gold/25 text-paper/70 transition-colors hover:border-gold hover:text-paper"
+              className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-xl border border-gold/25 text-paper/70 transition-colors hover:border-gold hover:text-paper"
               aria-label="Закрыть окно"
             >
               <X className="h-4 w-4" />
@@ -75,8 +74,8 @@ export default function LeadModal({
               {!sent ? (
                 <motion.form key="mform" onSubmit={submit} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
                   <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold-light">VIP GYM · Запись</span>
-                  <h3 className="mt-3 font-display text-[38px] font-medium leading-tight">
-                    Первый шаг — <span className="gold-text italic">знакомство</span>
+                  <h3 className="mt-3 font-display text-[38px] font-semibold uppercase leading-[1]">
+                    Первый шаг — <span className="gold-text">знакомство</span>
                   </h3>
                   <p className="mt-2 text-[13px] font-light leading-relaxed text-paper/55">
                     Оставьте контакты, и администратор свяжется с вами.
@@ -88,21 +87,21 @@ export default function LeadModal({
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Ваше имя"
-                      className="w-full rounded-[18px] border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 focus:border-gold focus:outline-none"
+                      className="w-full rounded-xl border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 focus:border-gold focus:outline-none"
                     />
                     <input
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+7 (___) ___-__-__"
-                      className="w-full rounded-[18px] border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 focus:border-gold focus:outline-none"
+                      className="w-full rounded-xl border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 focus:border-gold focus:outline-none"
                     />
                     <input
                       type="text"
                       value={interest}
                       onChange={(e) => setInterest(e.target.value)}
                       placeholder="Что вас интересует"
-                      className="w-full rounded-[18px] border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 focus:border-gold focus:outline-none"
+                      className="w-full rounded-xl border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 focus:border-gold focus:outline-none"
                     />
                   </div>
 
@@ -110,7 +109,7 @@ export default function LeadModal({
 
                   <button
                     type="submit"
-                    className="btn-gold mt-6 flex w-full items-center justify-center gap-2 rounded-full py-4 text-[12px] font-bold uppercase tracking-[0.14em]"
+                    className="btn-gold mt-6 flex w-full items-center justify-center gap-2 rounded-xl py-4 text-[12px] font-bold uppercase tracking-[0.14em]"
                   >
                     Отправить заявку
                     <ArrowUpRight className="h-4 w-4" />
@@ -134,10 +133,10 @@ export default function LeadModal({
                   animate={{ opacity: 1, scale: 1 }}
                   className="py-8 text-center"
                 >
-                  <div className="mx-auto flex h-18 w-18 items-center justify-center rounded-full border border-gold/50 bg-gold/15">
+                  <div className="mx-auto flex h-18 w-18 items-center justify-center rounded-xl border border-gold/50 bg-gold/15">
                     <Check className="h-8 w-8 text-gold-light" />
                   </div>
-                  <h3 className="mt-6 font-display text-[36px] font-medium">Заявка принята</h3>
+                  <h3 className="mt-6 font-display text-[36px] font-semibold uppercase">Заявка принята</h3>
                   <p className="mx-auto mt-3 max-w-[340px] text-[13px] font-light leading-[1.8] text-paper/65">
                     Спасибо! Администратор VIP GYM свяжется с вами в ближайшее время.
                   </p>
@@ -145,7 +144,7 @@ export default function LeadModal({
                     href={CLUB.telegram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-gold mt-7 inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-[11px] font-bold uppercase tracking-[0.14em]"
+                    className="btn-gold mt-7 inline-flex items-center gap-2 rounded-xl px-7 py-3.5 text-[11px] font-bold uppercase tracking-[0.14em]"
                   >
                     Написать в Telegram <ArrowUpRight className="h-4 w-4" />
                   </a>

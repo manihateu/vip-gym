@@ -21,7 +21,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://stimul-pereulok-robespera.clients.site'),
-  title: 'VIP GYM — фитнес-клуб в центре Ульяновска | пер. Робеспьера, 9',
+  title: 'VIP GYM — клуб силы и дисциплины в Ульяновске | пер. Робеспьера, 9',
   description:
     'VIP GYM в Ульяновске: тренажёрный зал, групповые программы, персональный тренинг, кроссфит, кардио, йога в гамаках, сайкл и финская сауна. Рейтинг 5.0 на Яндекс.Картах.',
   keywords: [

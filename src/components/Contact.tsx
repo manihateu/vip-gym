@@ -34,15 +34,15 @@ export default function Contact() {
 
   return (
     <section id="contacts" className="bg-ink px-3 py-6 sm:px-5 sm:py-8">
-      <div className="mx-auto max-w-[1400px] rounded-[38px] bg-paper px-6 py-16 text-ink sm:px-12 sm:py-20 lg:px-20 lg:py-28">
+      <div className="mx-auto max-w-[1400px] rounded-[24px] bg-paper px-6 py-16 text-ink sm:px-12 sm:py-20 lg:px-20 lg:py-28">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
           <div>
             <Reveal><Eyebrow dark>Контакты · Запись</Eyebrow></Reveal>
             <Reveal delay={0.08}>
-              <h2 className="mt-6 font-display text-[clamp(2.7rem,5.4vw,5rem)] font-medium leading-[0.96] tracking-[-0.02em]">
-               Ждём вас
+              <h2 className="mt-6 font-display text-[clamp(2.8rem,5.6vw,5.2rem)] font-semibold uppercase leading-[0.92] tracking-[0.01em]">
+                Приходите
                 <br />
-                <span className="italic text-gold-dark">в VIP GYM</span>
+                <span className="text-gold-dark">тренироваться</span>
               </h2>
             </Reveal>
             <Reveal delay={0.14}>
@@ -56,14 +56,14 @@ export default function Contact() {
               <div className="mt-10 space-y-3">
                 <a
                   href={CLUB.tel}
-                  className="lux-card flex items-center gap-4 rounded-[22px] border border-ink/10 bg-white/80 px-6 py-5"
+                  className="lux-card flex items-center gap-4 rounded-[14px] border border-ink/15 bg-white/80 px-6 py-5"
                 >
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-ink text-gold-light">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-ink text-gold-light">
                     <Phone className="h-4.5 w-4.5" />
                   </span>
                   <span className="flex-1">
                     <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/45">Телефон</span>
-                    <span className="mt-0.5 block font-display text-[24px] font-medium text-ink">{CLUB.phoneDisplay}</span>
+                    <span className="mt-0.5 block font-display text-[26px] font-semibold uppercase text-ink">{CLUB.phoneDisplay}</span>
                   </span>
                   <ArrowUpRight className="h-4 w-4 text-gold-dark" />
                 </a>
@@ -72,9 +72,9 @@ export default function Contact() {
                   href={CLUB.route}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="lux-card flex items-center gap-4 rounded-[22px] border border-ink/10 bg-white/80 px-6 py-5"
+                  className="lux-card flex items-center gap-4 rounded-[14px] border border-ink/15 bg-white/80 px-6 py-5"
                 >
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-ink text-gold-light">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-ink text-gold-light">
                     <MapPin className="h-4.5 w-4.5" />
                   </span>
                   <span className="flex-1">
@@ -84,8 +84,8 @@ export default function Contact() {
                   <ArrowUpRight className="h-4 w-4 text-gold-dark" />
                 </a>
 
-                <div className="flex items-center gap-4 rounded-[22px] border border-ink/10 bg-white/80 px-6 py-5">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-ink text-gold-light">
+                <div className="flex items-center gap-4 rounded-[14px] border border-ink/15 bg-white/80 px-6 py-5">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-ink text-gold-light">
                     <Clock className="h-4.5 w-4.5" />
                   </span>
                   <span>
@@ -104,7 +104,7 @@ export default function Contact() {
                   href={CLUB.telegram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white/70 px-5 py-3 text-[12px] font-semibold text-ink transition-all hover:-translate-y-1 hover:border-gold-dark"
+                  className="inline-flex items-center gap-2 rounded-lg border border-ink/15 bg-white/70 px-5 py-3 text-[11px] font-bold uppercase tracking-[0.1em] text-ink transition-all hover:-translate-y-1 hover:border-gold-dark"
                 >
                   <Send className="h-3.5 w-3.5 text-gold-dark" /> Telegram
                 </a>
@@ -112,7 +112,7 @@ export default function Contact() {
                   href={CLUB.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white/70 px-5 py-3 text-[12px] font-semibold text-ink transition-all hover:-translate-y-1 hover:border-gold-dark"
+                  className="inline-flex items-center gap-2 rounded-lg border border-ink/15 bg-white/70 px-5 py-3 text-[11px] font-bold uppercase tracking-[0.1em] text-ink transition-all hover:-translate-y-1 hover:border-gold-dark"
                 >
                   <MessageCircle className="h-3.5 w-3.5 text-gold-dark" /> WhatsApp
                 </a>
@@ -120,7 +120,7 @@ export default function Contact() {
                   href={CLUB.vk}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white/70 px-5 py-3 text-[12px] font-semibold text-ink transition-all hover:-translate-y-1 hover:border-gold-dark"
+                  className="inline-flex items-center gap-2 rounded-lg border border-ink/15 bg-white/70 px-5 py-3 text-[11px] font-bold uppercase tracking-[0.1em] text-ink transition-all hover:-translate-y-1 hover:border-gold-dark"
                 >
                   VK
                   <ArrowUpRight className="h-3.5 w-3.5 text-gold-dark" />
@@ -131,8 +131,7 @@ export default function Contact() {
 
           {/* Form card */}
           <Reveal delay={0.14}>
-            <div className="relative flex h-full flex-col overflow-hidden rounded-[32px] border border-gold/40 bg-ink p-7 text-paper shadow-[0_35px_80px_-28px_rgba(0,0,0,.55)] sm:p-10">
-              <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(201,162,75,.2),transparent_70%)] blur-xl" />
+            <div className="relative flex h-full flex-col overflow-hidden rounded-[18px] border border-gold/40 bg-ink p-7 text-paper shadow-[0_35px_80px_-28px_rgba(0,0,0,.55)] sm:p-10">
 
               <AnimatePresence>
                 {!sent ? (
@@ -148,7 +147,7 @@ export default function Contact() {
                     <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-light">
                       Запись на визит
                     </span>
-                    <h3 className="mt-3 font-display text-[34px] font-medium leading-tight">
+                    <h3 className="mt-3 font-display text-[36px] font-semibold uppercase leading-tight">
                       Оставьте контакты
                     </h3>
                     <p className="mt-2 text-[13px] font-light leading-relaxed text-paper/55">
@@ -163,7 +162,7 @@ export default function Contact() {
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                           placeholder="Как к вам обращаться"
-                          className="w-full rounded-[18px] border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 transition-colors focus:border-gold focus:outline-none"
+                          className="w-full rounded-xl border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 transition-colors focus:border-gold focus:outline-none"
                         />
                       </label>
                       <label className="block">
@@ -173,7 +172,7 @@ export default function Contact() {
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           placeholder="+7 (___) ___-__-__"
-                          className="w-full rounded-[18px] border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 transition-colors focus:border-gold focus:outline-none"
+                          className="w-full rounded-xl border border-gold/20 bg-white/[0.04] px-5 py-4 text-[14px] text-paper placeholder:text-paper/30 transition-colors focus:border-gold focus:outline-none"
                         />
                       </label>
                       <label className="block">
@@ -181,7 +180,7 @@ export default function Contact() {
                         <select
                           value={interest}
                           onChange={(e) => setInterest(e.target.value)}
-                          className="w-full appearance-none rounded-[18px] border border-gold/20 bg-[#141418] px-5 py-4 text-[14px] text-paper transition-colors focus:border-gold focus:outline-none"
+                          className="w-full appearance-none rounded-xl border border-gold/20 bg-[#141418] px-5 py-4 text-[14px] text-paper transition-colors focus:border-gold focus:outline-none"
                         >
                           {INTERESTS.map((item) => <option key={item} value={item}>{item}</option>)}
                         </select>
@@ -213,7 +212,7 @@ export default function Contact() {
 
                     <button
                       type="submit"
-                      className="btn-gold mt-7 flex w-full items-center justify-center gap-2.5 rounded-full py-4 text-[12px] font-bold uppercase tracking-[0.14em]"
+                      className="btn-gold mt-7 flex w-full items-center justify-center gap-2.5 rounded-xl py-4 text-[12px] font-bold uppercase tracking-[0.14em]"
                     >
                       Отправить заявку
                       <ArrowUpRight className="h-4 w-4" />
@@ -242,7 +241,7 @@ export default function Contact() {
                     >
                       <Check className="h-9 w-9 text-gold-light" strokeWidth={1.8} />
                     </motion.div>
-                    <h3 className="mt-7 font-display text-[38px] font-medium leading-tight">Заявка принята</h3>
+                    <h3 className="mt-7 font-display text-[38px] font-semibold uppercase leading-tight">Заявка принята</h3>
                     <p className="mt-3 max-w-[340px] text-[14px] font-light leading-[1.8] text-paper/65">
                       Спасибо, {name.trim()}! Администратор VIP GYM свяжется с вами по номеру {phone}.
                       Для оперативной связи также можно написать в мессенджер.
@@ -252,14 +251,14 @@ export default function Contact() {
                         href={CLUB.telegram}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="btn-gold rounded-full px-6 py-3.5 text-[11px] font-bold uppercase tracking-[0.14em]"
+                        className="btn-gold rounded-xl px-6 py-3.5 text-[11px] font-bold uppercase tracking-[0.14em]"
                       >
                         Написать в Telegram
                       </a>
                       <button
                         type="button"
                         onClick={() => { setSent(false); setName(''); setPhone(''); }}
-                        className="btn-ghost rounded-full px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.14em]"
+                        className="btn-ghost rounded-xl px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.14em]"
                       >
                         Новая заявка
                       </button>
@@ -273,7 +272,7 @@ export default function Contact() {
 
         {/* Map */}
         <Reveal delay={0.12}>
-          <div className="mt-14 overflow-hidden rounded-[30px] border border-ink/10 bg-white">
+          <div className="mt-14 overflow-hidden rounded-[16px] border border-ink/15 bg-white">
             <iframe
               title="VIP GYM на карте — Ульяновск, переулок Робеспьера, 9"
               src={`https://yandex.ru/map-widget/v1/?pt=${CLUB.coords.lon},${CLUB.coords.lat}&z=16&l=map`}

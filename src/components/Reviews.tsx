@@ -12,22 +12,22 @@ export default function Reviews() {
 
   return (
     <section id="reviews" className="bg-ink px-3 py-6 sm:px-5 sm:py-8">
-      <div className="mx-auto max-w-[1400px] rounded-[38px] bg-paper px-6 py-16 text-ink sm:px-12 sm:py-20 lg:px-20 lg:py-28">
+      <div className="mx-auto max-w-[1400px] rounded-[24px] bg-paper px-6 py-16 text-ink sm:px-12 sm:py-20 lg:px-20 lg:py-28">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <Reveal><Eyebrow dark>Отзывы гостей</Eyebrow></Reveal>
             <Reveal delay={0.08}>
-              <h2 className="mt-6 font-display text-[clamp(2.6rem,5vw,4.6rem)] font-medium leading-[0.98] tracking-[-0.02em]">
-                Нам доверяют
+              <h2 className="mt-6 font-display text-[clamp(2.8rem,5.4vw,5rem)] font-semibold uppercase leading-[0.92] tracking-[0.01em]">
+                Рейтинг <span className="text-gold-dark">5.0</span>
                 <br />
-                <span className="italic text-gold-dark">каждый день</span>
+                Подтверждён отзывами
               </h2>
             </Reveal>
 
             <Reveal delay={0.14}>
-              <div className="mt-10 rounded-[28px] border border-ink/10 bg-white/85 p-8">
+              <div className="mt-10 rounded-[16px] border border-ink/15 bg-white/85 p-8">
                 <div className="flex items-center gap-4">
-                  <div className="font-display text-[82px] font-semibold leading-none text-ink">
+                  <div className="font-display text-[82px] font-semibold uppercase leading-none text-ink">
                     5.0
                   </div>
                   <div>
@@ -44,7 +44,7 @@ export default function Reviews() {
                   href={CLUB.yandexMaps}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-7 flex items-center justify-between rounded-full bg-ink px-5 py-3.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-paper transition-all hover:-translate-y-0.5 hover:bg-[#1B1B20]"
+                  className="mt-7 flex items-center justify-between rounded-xl bg-ink px-5 py-3.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-paper transition-all hover:-translate-y-0.5 hover:bg-[#1B1B20]"
                 >
                   Все отзывы на Яндекс.Картах
                   <ArrowUpRight className="h-4 w-4 text-gold-light" />
@@ -64,7 +64,7 @@ export default function Reviews() {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.96 }}
                     transition={{ duration: 0.5, delay: Math.min(i * 0.04, 0.25), ease: EASE }}
-                    className="lux-card flex flex-col rounded-[26px] border border-ink/10 bg-white/80 p-7"
+                    className="lux-card flex flex-col rounded-[14px] border border-ink/15 bg-white/80 p-7"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex gap-0.5">
@@ -92,7 +92,7 @@ export default function Reviews() {
                   <button
                     type="button"
                     onClick={() => setExpanded(true)}
-                    className="btn-ink rounded-full px-8 py-4 text-[11px] font-semibold uppercase tracking-[0.16em]"
+                    className="btn-ink rounded-xl px-8 py-4 text-[11px] font-semibold uppercase tracking-[0.16em]"
                   >
                     Показать ещё отзывы
                   </button>

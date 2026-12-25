@@ -34,7 +34,7 @@ export function Eyebrow({ children, dark = false }: { children: ReactNode; dark?
     <div className="flex items-center gap-3">
       <span className="h-px w-8 bg-gold" />
       <span
-        className={`text-[11px] font-semibold uppercase tracking-[0.26em] ${dark ? 'text-[#8A6E32]' : 'text-gold-light'}`}
+        className={`text-[11px] font-bold uppercase tracking-[0.18em] ${dark ? 'text-[#8A6E32]' : 'text-gold-light'}`}
       >
         {children}
       </span>
