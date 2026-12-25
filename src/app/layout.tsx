@@ -1,20 +1,25 @@
 import type { Metadata, Viewport } from 'next';
-import { Oswald, Manrope } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import { CLUB, SCHEDULE } from '@/data/club';
 import ModalProvider from '@/components/ModalContext';
 import { ScrollProgress } from '@/components/Motion';
 
-const oswald = Oswald({
-  subsets: ['latin', 'cyrillic'],
-  weight: ['400', '500', '600', '700'],
+//Self-hosted fonts: no Google Fonts fetch at build time (Vercel-safe).
+const oswald = localFont({
+  src: [
+    { path: './fonts/oswald-cyrillic.woff2', weight: '200 700', style: 'normal' },
+    { path: './fonts/oswald-latin.woff2', weight: '200 700', style: 'normal' },
+  ],
   variable: '--font-oswald',
   display: 'swap',
 });
 
-const manrope = Manrope({
-  subsets: ['latin', 'cyrillic'],
-  weight: ['300', '400', '500', '600', '700', '800'],
+const manrope = localFont({
+  src: [
+    { path: './fonts/manrope-cyrillic.woff2', weight: '200 800', style: 'normal' },
+    { path: './fonts/manrope-latin.woff2', weight: '200 800', style: 'normal' },
+  ],
   variable: '--font-manrope',
   display: 'swap',
 });
