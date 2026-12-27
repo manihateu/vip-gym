@@ -46,8 +46,8 @@ export default function Header() {
             : 'bg-transparent border-b border-transparent'
         }`}
       >
-        <div className="mx-auto flex h-[76px] max-w-[1400px] items-center justify-between gap-6 px-5 sm:px-8 lg:px-12">
-          <a href="#top" className="group flex items-center gap-3.5" aria-label="VIP GYM — на главную">
+        <div className="mx-auto flex h-[76px] max-w-[1400px] items-center justify-between gap-2.5 px-4 sm:gap-5 sm:px-8 lg:px-8 xl:px-8 2xl:px-12">
+          <a href="#top" className="group flex shrink-0 items-center gap-2.5 sm:gap-3.5" aria-label="VIP GYM — на главную">
             <div className="relative flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl border border-gold/40 bg-[#0E0E11]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -57,21 +57,21 @@ export default function Header() {
               />
             </div>
             <div className="flex flex-col">
-              <span className="font-display text-[22px] font-semibold leading-none tracking-[0.12em] text-paper">
+              <span className="font-display text-[20px] font-semibold leading-none tracking-[0.12em] text-paper sm:text-[22px]">
                 VIP <span className="gold-text">GYM</span>
               </span>
-              <span className="mt-1 text-[9px] font-medium uppercase tracking-[0.3em] text-paper/45">
+              <span className="mt-1 hidden text-[9px] font-medium uppercase tracking-[0.3em] text-paper/45 sm:block xl:hidden 2xl:block">
                 Ульяновск · пер. Робеспьера
               </span>
             </div>
           </a>
 
-          <nav className="hidden items-center gap-1 xl:flex" aria-label="Основная навигация">
+          <nav className="hidden items-center gap-0 xl:flex 2xl:gap-1" aria-label="Основная навигация">
             {LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="group relative rounded-lg px-4 py-2 text-[12px] font-semibold uppercase tracking-[0.06em] text-paper/70 transition-colors hover:text-paper"
+                className="group relative whitespace-nowrap rounded-lg px-2.5 py-2 text-[11px] font-semibold uppercase tracking-[0.04em] text-paper/70 transition-colors hover:text-paper 2xl:px-3.5 2xl:text-[12px] 2xl:tracking-[0.06em]"
               >
                 {link.label}
                 <span className="absolute bottom-0.5 left-4 right-4 h-px origin-left scale-x-0 bg-gold transition-transform duration-300 group-hover:scale-x-100" />
@@ -79,10 +79,10 @@ export default function Header() {
             ))}
           </nav>
 
-          <div className="hidden items-center gap-4 md:flex">
+          <div className="hidden shrink-0 items-center gap-3 xl:flex 2xl:gap-4">
             <a
               href={CLUB.tel}
-              className="flex items-center gap-2 text-[13px] font-medium tracking-wide text-paper/85 transition-colors hover:text-gold-light"
+              className="flex items-center gap-2 whitespace-nowrap text-[12px] font-medium tracking-wide text-paper/85 transition-colors hover:text-gold-light 2xl:text-[13px]"
             >
               <Phone className="h-3.5 w-3.5 text-gold" strokeWidth={1.8} />
               {CLUB.phoneDisplay}
@@ -90,7 +90,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => openLead('Записаться на визит')}
-              className="btn-gold flex items-center gap-2 rounded-xl px-5 py-2.5 text-[12px] font-bold uppercase tracking-[0.12em]"
+              className="btn-gold flex items-center gap-2 whitespace-nowrap rounded-xl px-3.5 py-2.5 text-[11px] font-bold uppercase tracking-[0.1em] 2xl:px-5 2xl:text-[12px] 2xl:tracking-[0.12em]"
             >
               Записаться
               <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
@@ -100,7 +100,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => setMenuOpen(true)}
-            className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold/25 bg-[#111114]/80 text-paper md:hidden"
+            className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold/25 bg-[#111114]/80 text-paper xl:hidden"
             aria-label="Открыть меню"
           >
             <Menu className="h-5 w-5" />
@@ -115,7 +115,7 @@ export default function Header() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-[80] bg-[#08080A]/98 backdrop-blur-2xl md:hidden"
+            className="fixed inset-0 z-[80] bg-[#08080A] xl:hidden"
           >
             <div className="flex h-[76px] items-center justify-between px-5">
               <span className="font-display text-[22px] font-semibold tracking-[0.12em]">

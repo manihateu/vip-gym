@@ -46,7 +46,7 @@ export default function Gallery() {
 
   return (
     <section id="gallery" className="relative overflow-hidden bg-ink py-24 sm:py-32">
-      <div className="sport-grid pointer-events-none absolute inset-0 opacity-40" />
+
       <div className="relative mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div>
@@ -91,9 +91,7 @@ export default function Gallery() {
                   animate={{ opacity: 1, scale: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.92 }}
                   transition={{ duration: 0.55, delay: Math.min(i * 0.035, 0.35), ease: EASE }}
-                  className={`gallery-item group relative overflow-hidden rounded-[14px] border border-gold/20 bg-ink-card text-left hover:border-gold/70 ${
-                    photo.orientation === 'portrait' ? 'row-span-2 aspect-[3/4]' : 'aspect-[4/3]'
-                  }`}
+                  className="gallery-item group relative aspect-[4/3] overflow-hidden rounded-[14px] border border-gold/20 bg-ink-card text-left hover:border-gold/70"
                   aria-label={`Открыть фото ${i + 1}`}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -35,11 +35,11 @@ export default function Contact() {
   return (
     <section id="contacts" className="bg-ink px-3 py-6 sm:px-5 sm:py-8">
       <div className="mx-auto max-w-[1400px] rounded-[24px] bg-paper px-6 py-16 text-ink sm:px-12 sm:py-20 lg:px-20 lg:py-28">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
+        <div className="grid grid-cols-1 gap-12 xl:grid-cols-[1fr_1fr] xl:gap-16">
           <div>
             <Reveal><Eyebrow dark>Контакты · Запись</Eyebrow></Reveal>
             <Reveal delay={0.08}>
-              <h2 className="mt-6 font-display text-[clamp(2.8rem,5.6vw,5.2rem)] font-semibold uppercase leading-[0.92] tracking-[0.01em]">
+              <h2 className="mt-6 font-display text-[clamp(2rem,8vw,5.2rem)] font-semibold uppercase leading-[0.92] tracking-[0.01em] xl:text-[clamp(2.8rem,4.4vw,5.2rem)]">
                 Приходите
                 <br />
                 <span className="text-gold-dark">тренироваться</span>
@@ -63,7 +63,7 @@ export default function Contact() {
                   </span>
                   <span className="flex-1">
                     <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/45">Телефон</span>
-                    <span className="mt-0.5 block font-display text-[26px] font-semibold uppercase text-ink">{CLUB.phoneDisplay}</span>
+                    <span className="mt-0.5 block break-words font-display text-[20px] font-semibold uppercase text-ink sm:text-[26px]">{CLUB.phoneDisplay}</span>
                   </span>
                   <ArrowUpRight className="h-4 w-4 text-gold-dark" />
                 </a>
@@ -79,7 +79,7 @@ export default function Contact() {
                   </span>
                   <span className="flex-1">
                     <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/45">Адрес</span>
-                    <span className="mt-0.5 block text-[15px] font-semibold text-ink">{CLUB.address}</span>
+                    <span className="mt-0.5 block break-words text-[14px] font-semibold text-ink sm:text-[15px]">{CLUB.address}</span>
                   </span>
                   <ArrowUpRight className="h-4 w-4 text-gold-dark" />
                 </a>
@@ -131,7 +131,7 @@ export default function Contact() {
 
           {/* Form card */}
           <Reveal delay={0.14}>
-            <div className="relative flex h-full flex-col overflow-hidden rounded-[18px] border border-gold/40 bg-ink p-7 text-paper shadow-[0_35px_80px_-28px_rgba(0,0,0,.55)] sm:p-10">
+            <div className="relative flex h-full flex-col overflow-hidden rounded-[18px] border border-gold/40 bg-ink p-5 text-paper shadow-[0_35px_80px_-28px_rgba(0,0,0,.55)] sm:p-10">
 
               <AnimatePresence>
                 {!sent ? (
@@ -147,7 +147,7 @@ export default function Contact() {
                     <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-light">
                       Запись на визит
                     </span>
-                    <h3 className="mt-3 font-display text-[36px] font-semibold uppercase leading-tight">
+                    <h3 className="mt-3 font-display text-[clamp(1.8rem,5vw,2.25rem)] font-semibold uppercase leading-tight">
                       Оставьте контакты
                     </h3>
                     <p className="mt-2 text-[13px] font-light leading-relaxed text-paper/55">

@@ -85,7 +85,7 @@ export default function Schedule() {
 
           <Reveal delay={0.12}>
             <div className="overflow-hidden rounded-[16px] border border-gold/20 bg-[#101014]">
-              <div className="flex items-center justify-between border-b border-gold/15 px-7 py-5">
+              <div className="flex items-center justify-between border-b border-gold/15 px-4 py-5 sm:px-7">
                 <span className="flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-paper/55">
                   <Clock className="h-4 w-4 text-gold" /> Часы работы
                 </span>
@@ -101,26 +101,26 @@ export default function Schedule() {
                       whileInView={{ opacity: 1, x: 0 }}
                       viewport={{ once: true, amount: 0.4 }}
                       transition={{ duration: 0.5, delay: i * 0.05 }}
-                      className={`flex items-center justify-between px-7 py-5 transition-colors ${
+                      className={`flex flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-4 transition-colors sm:flex-nowrap sm:px-7 sm:py-5 ${
                         active ? 'bg-gold/10' : 'hover:bg-white/[0.02]'
                       }`}
                     >
-                      <div className="flex items-center gap-4">
+                      <div className="flex items-center gap-2.5 sm:gap-4">
                         <span className={`flex h-9 w-9 items-center justify-center rounded-lg text-[11px] font-bold uppercase tracking-wider ${
                           active ? 'bg-gold text-ink' : 'border border-gold/20 text-paper/50'
                         }`}>
                           {row.short}
                         </span>
-                        <span className={`text-[14px] ${active ? 'font-semibold text-paper' : 'text-paper/65'}`}>
+                        <span className={`text-[13px] sm:text-[14px] ${active ? 'font-semibold text-paper' : 'text-paper/65'}`}>
                           {row.day}
                           {active && (
-                            <span className="ml-3 rounded-full border border-gold/40 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-gold-light">
+                            <span className="ml-2 rounded-full border border-gold/40 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-gold-light sm:ml-3">
                               сегодня
                             </span>
                           )}
                         </span>
                       </div>
-                      <span className={`font-display text-[24px] font-medium tracking-wide ${active ? 'text-gold-light' : 'text-paper/85'}`}>
+                      <span className={`ml-auto font-display text-[18px] font-medium tracking-wide sm:ml-0 sm:text-[22px] md:text-[24px] ${active ? 'text-gold-light' : 'text-paper/85'}`}>
                         {row.hours}
                       </span>
                     </motion.div>

@@ -13,13 +13,12 @@ export default function Hero() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
   const yMain = useTransform(scrollYProgress, [0, 1], [0, -60]);
   const ySmall = useTransform(scrollYProgress, [0, 1], [0, 45]);
-  const yBadge = useTransform(scrollYProgress, [0, 1], [0, -90]);
+  const yBadge = useTransform(scrollYProgress, [0, 1], [0, -30]);
 
   return (
     <section id="top" ref={ref} className="relative overflow-hidden bg-ink pt-[76px]">
       {/* Strict architectural backdrop */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="sport-grid absolute inset-0 opacity-70" />
         <div className="absolute inset-x-0 top-0 h-px bg-gold/20" />
         <div className="absolute right-[8%] top-28 hidden select-none font-display text-[clamp(8rem,20vw,20rem)] font-bold uppercase leading-none tracking-[-0.04em] text-white/[0.025] xl:block">
           VIP GYM
@@ -31,14 +30,17 @@ export default function Hero() {
         {/* Left — monumental statement */}
         <div className="relative z-10">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }}>
-            <Eyebrow>Фитнес-клуб · Ульяновск · Пер. Робеспьера, 9</Eyebrow>
+            <Eyebrow>
+              <span className="inline-block whitespace-nowrap">Фитнес-клуб · Ульяновск</span>{' '}
+              <span className="inline-block whitespace-nowrap">· пер. Робеспьера, 9</span>
+            </Eyebrow>
           </motion.div>
 
           <motion.h1
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
-            className="mt-7 font-display text-[clamp(3.6rem,8vw,7.2rem)] font-semibold uppercase leading-[0.9] tracking-[-0.01em] text-paper"
+            className="mt-7 font-display text-[clamp(2.5rem,8vw,7.2rem)] font-semibold uppercase leading-[0.9] tracking-[-0.01em] text-paper"
           >
             Сила
             <br />
@@ -98,7 +100,7 @@ export default function Hero() {
                 <div className="font-display text-[30px] font-semibold uppercase leading-none text-paper">
                   {item.value}
                 </div>
-                <div className="mt-2 text-[10px] uppercase tracking-[0.16em] text-paper/45">{item.label}</div>
+                <div className="mt-2 break-words text-[9px] leading-snug uppercase tracking-[0.08em] text-paper/45 sm:text-[10px] sm:tracking-[0.14em]">{item.label}</div>
               </div>
             ))}
           </motion.div>
@@ -152,7 +154,7 @@ export default function Hero() {
 
           <motion.div
             style={{ y: yBadge }}
-            className="absolute -right-1 top-[12%] z-20 flex items-center gap-3 rounded-xl border border-gold/50 bg-[#101014]/95 px-4 py-3 shadow-levitate backdrop-blur-xl"
+            className="absolute -right-1 top-[16%] z-20 flex items-center gap-3 rounded-xl border border-gold/50 bg-[#101014] px-4 py-3 shadow-levitate sm:top-[12%]"
           >
             <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-gold/15">
               <Star className="h-5 w-5 fill-gold text-gold" />
@@ -168,7 +170,7 @@ export default function Hero() {
             <span className="text-[12px] font-medium uppercase tracking-[0.06em] text-paper/85">{CLUB.shortAddress}</span>
           </div>
 
-          <div className="absolute right-[8%] top-[2%] z-20 flex items-center gap-2 rounded-xl border border-gold/30 bg-[#101014]/90 px-3.5 py-2 backdrop-blur-xl">
+          <div className="absolute left-0 top-0 z-20 flex items-center gap-2 rounded-xl border border-gold/30 bg-[#101014] px-3.5 py-2 shadow-levitate">
             <Clock className="h-3.5 w-3.5 text-gold" />
             <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-paper/75">Ежедневно</span>
           </div>

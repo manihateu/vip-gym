@@ -53,7 +53,7 @@ export default function About() {
             </Reveal>
 
             <Reveal delay={0.26}>
-              <div className="mt-12 grid grid-cols-3 gap-4 border-t border-ink/15 pt-8">
+              <div className="mt-12 grid grid-cols-1 gap-6 border-t border-ink/15 pt-8 sm:grid-cols-3 sm:gap-4">
                 {[
                   { n: '5.0', t: 'рейтинг на Яндекс.Картах' },
                   { n: '214', t: 'отзыва гостей' },
@@ -63,7 +63,7 @@ export default function About() {
                     <div className="font-display text-[42px] font-semibold uppercase leading-none text-ink sm:text-[54px]">
                       {s.n}
                     </div>
-                    <div className="mt-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/50">{s.t}</div>
+                    <div className="mt-2 break-words text-[10px] font-semibold uppercase tracking-[0.1em] text-ink/50">{s.t}</div>
                   </div>
                 ))}
               </div>

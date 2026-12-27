@@ -38,7 +38,7 @@ export default function Membership() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.85, ease: EASE }}
-                  className="levitate relative flex h-full flex-col overflow-hidden rounded-[18px] border border-gold/60 bg-ink p-8 text-paper shadow-[0_35px_80px_-25px_rgba(0,0,0,.55)] sm:p-10"
+                  className="levitate relative flex h-full flex-col overflow-hidden rounded-[18px] border border-gold/60 bg-ink p-6 text-paper shadow-[0_35px_80px_-25px_rgba(0,0,0,.55)] sm:p-10 lg:p-6 xl:p-10"
                 >
                   <div className="relative flex items-center justify-between">
                     <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-light">
@@ -48,7 +48,7 @@ export default function Membership() {
                       <Dumbbell className="h-5 w-5 text-gold-light" strokeWidth={1.8} />
                     </span>
                   </div>
-                  <div className="relative mt-8 font-display text-[40px] font-semibold uppercase leading-[1] text-paper">
+                  <div className="relative mt-8 font-display text-[clamp(1.5rem,4vw,2.375rem)] font-semibold uppercase leading-[1] text-paper lg:text-[clamp(1.5rem,2.3vw,2.375rem)]">
                     {m.name}
                   </div>
                   <p className="relative mt-4 text-[14px] font-light leading-[1.8] text-paper/65">
@@ -80,14 +80,14 @@ export default function Membership() {
                   </div>
                 </motion.div>
               ) : (
-                <div className="lux-card flex h-full flex-col rounded-[18px] border border-ink/15 bg-white/80 p-8 sm:p-10">
+                <div className="lux-card flex h-full flex-col rounded-[18px] border border-ink/15 bg-white/80 p-6 sm:p-10 lg:p-6 xl:p-10">
                   <div className="flex items-center justify-between">
                     <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark">
                       {m.label}
                     </span>
                     <span className="font-display text-[22px] text-ink/25">{m.index}</span>
                   </div>
-                  <div className="mt-8 font-display text-[38px] font-semibold uppercase leading-[1] text-ink">
+                  <div className="mt-8 break-words font-display text-[clamp(1.5rem,4vw,2.375rem)] font-semibold uppercase leading-[1] text-ink lg:text-[clamp(1.5rem,2.3vw,2.375rem)]">
                     {m.name}
                   </div>
                   <p className="mt-4 text-[14px] font-light leading-[1.8] text-ink/65">{m.text}</p>

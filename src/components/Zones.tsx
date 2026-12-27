@@ -22,7 +22,7 @@ export default function Zones() {
 
   return (
     <section id="zones" className="relative overflow-hidden bg-ink py-24 sm:py-32">
-      <div className="sport-grid pointer-events-none absolute inset-0 opacity-40" />
+
       <div className="relative mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[.85fr_1.15fr] lg:gap-20">
           <div className="lg:sticky lg:top-28 lg:self-start">
@@ -69,14 +69,14 @@ export default function Zones() {
                     <button
                       type="button"
                       onClick={() => setOpen(isOpen ? null : i)}
-                      className="flex w-full items-center gap-5 px-5 py-5 text-left sm:px-7"
+                      className="flex w-full items-center gap-3 px-4 py-5 text-left sm:gap-5 sm:px-7"
                       aria-expanded={isOpen}
                     >
                       <span className={`font-display text-[22px] font-medium transition-colors ${isOpen ? 'text-gold' : 'text-paper/35'}`}>
                         {zone.index}
                       </span>
                       <span className="flex-1">
-                        <span className="block font-display text-[26px] font-semibold uppercase leading-tight tracking-[0.02em] text-paper sm:text-[30px]">
+                        <span className="block break-words font-display text-[clamp(1.25rem,4.5vw,1.875rem)] font-semibold uppercase leading-tight tracking-[0.02em] text-paper sm:text-[30px]">
                           {zone.title}
                         </span>
                         <span className="mt-1 block text-[12px] tracking-[0.02em] text-paper/45">

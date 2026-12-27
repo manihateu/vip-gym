@@ -13,8 +13,8 @@ export default function Reviews() {
   return (
     <section id="reviews" className="bg-ink px-3 py-6 sm:px-5 sm:py-8">
       <div className="mx-auto max-w-[1400px] rounded-[24px] bg-paper px-6 py-16 text-ink sm:px-12 sm:py-20 lg:px-20 lg:py-28">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
-          <div className="lg:sticky lg:top-28 lg:self-start">
+        <div className="grid grid-cols-1 gap-12 xl:grid-cols-[.8fr_1.2fr] xl:gap-16">
+          <div className="xl:sticky xl:top-28 xl:self-start">
             <Reveal><Eyebrow dark>Отзывы гостей</Eyebrow></Reveal>
             <Reveal delay={0.08}>
               <h2 className="mt-6 font-display text-[clamp(2.8rem,5.4vw,5rem)] font-semibold uppercase leading-[0.92] tracking-[0.01em]">

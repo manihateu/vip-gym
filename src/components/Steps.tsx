@@ -34,15 +34,15 @@ export default function Steps() {
           </Reveal>
         </div>
 
-        <div className="relative mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="pointer-events-none absolute left-8 right-8 top-11 hidden h-px bg-gradient-to-r from-gold/50 via-gold/25 to-gold/50 lg:block" />
+        <div className="relative mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 2xl:grid-cols-4">
+          <div className="pointer-events-none absolute left-8 right-8 top-11 hidden h-px bg-gradient-to-r from-gold/50 via-gold/25 to-gold/50 2xl:block" />
           {STEPS.map((step, i) => (
             <Reveal key={step.num} delay={i * 0.09} y={36}>
               <div className="lux-card group relative flex h-full flex-col rounded-[16px] border border-ink/15 bg-white/80 p-7 hover:bg-white">
                 <div className="relative flex h-14 w-14 items-center justify-center rounded-xl bg-ink font-display text-[26px] font-semibold text-gold-light shadow-[0_14px_30px_-12px_rgba(0,0,0,.45)] transition-transform duration-500 group-hover:-translate-y-1.5">
                   {step.num}
                 </div>
-                <h3 className="mt-7 font-display text-[27px] font-semibold uppercase leading-tight text-ink">
+                <h3 className="mt-7 break-words font-display text-[clamp(1.15rem,2.6vw,1.65rem)] font-semibold uppercase leading-tight text-ink">
                   {step.title}
                 </h3>
                 <p className="mt-3 text-[13px] font-light leading-[1.8] text-ink/65">{step.text}</p>
